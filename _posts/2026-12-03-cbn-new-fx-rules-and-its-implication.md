@@ -88,7 +88,7 @@ The maximum amount that can be sold to a resident customer is $100,000 per quart
 
 These transactions must be conducted through a maximum of two Form C applications, with each application capped at $50,000.
 
-Form C is a document used in Nigeria for foreign exchange transactions relating to eligible imports and other approved transactions.
+> Form C is a document used in Nigeria for foreign exchange transactions relating to eligible imports and other approved transactions.
 
 The circular also provides for a simplified Form C process for eligible small-value trade payments, subject to specified conditions.
 
