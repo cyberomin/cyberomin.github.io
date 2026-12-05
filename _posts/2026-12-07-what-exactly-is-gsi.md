@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "GSI: How One Bank Can Recover Your Loan From Another Bank in Nigeria"
-date:   2026-12-05
+date:   2026-12-07
 categories: startup
 description: "Imagine you borrowed ₦500,000 from GTBank. You have a repayment agreement with the bank, but for one reason or another, you stopped making payments."
 ---
