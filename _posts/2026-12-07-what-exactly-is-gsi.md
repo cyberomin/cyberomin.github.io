@@ -31,7 +31,7 @@ And honestly, it is one of those policies that more Nigerians should understand 
 
 Let's break it down.
 
-## What exactly is GSI?
+### What exactly is GSI?
 
 GSI stands for Global Standing Instruction.
 
@@ -56,7 +56,7 @@ The idea is straightforward: having multiple bank accounts should not become a w
 
 The CBN's guidelines describe GSI as a last resort for recovering overdue loans. It is not supposed to be the first action a bank takes whenever a repayment is missed.
 
-## How does GSI actually work?
+### How does GSI actually work?
 
 The interesting part is that this process doesn't require the bank that gave you the loan to know every other bank where you have an account.
 
@@ -100,7 +100,7 @@ This is how money in your UBA account can end up being used to settle a GTBank l
 
 The process is automated, and the creditor bank does not need to obtain a fresh instruction from you each time an eligible recovery is initiated under your existing GSI mandate.
 
-## Can GSI take money from all my bank accounts?
+### Can GSI take money from all my bank accounts?
 
 Not exactly. The CBN guidelines specify the types of accounts that qualify for GSI recovery.
 
@@ -121,7 +121,7 @@ _That is something people who operate joint accounts should pay attention to._
 
 However, not every account is automatically available for recovery. The guidelines recognise certain accounts with legitimate restrictions, such as those affected by court orders, probate matters, fraud investigations or CBN directives.
 
-## Does this mean a bank can take all my money?
+### Does this mean a bank can take all my money?
 
 No. And this is an important distinction.
 
@@ -150,7 +150,7 @@ The guidelines also provide penalties for financial institutions that misuse the
 
 So, while the system gives lenders considerable recovery powers, it also places responsibilities on them.
 
-## Another interesting thing: GSI recovery can continue until you repay your loan
+### Another interesting thing: GSI recovery can continue until you repay your loan
 
 When GSI was introduced in 2020, the recovery process had restrictions around the frequency of attempts.
 
@@ -170,7 +170,7 @@ The CBN's 2022 circular states that the automated recovery arrangement remains i
 
 So, moving money between banks or keeping your accounts empty when a recovery attempt happens does not necessarily make the outstanding debt disappear.
 
-## What does this mean for everyday Nigerians?
+### What does this mean for everyday Nigerians?
 
 There are a few important implications for anyone who uses a bank account in Nigeria.
 
@@ -210,7 +210,7 @@ They must have a valid mandate, follow the applicable rules and recover only eli
 
 If a bank wrongly debits your account, the guidelines provide for the reversal of the wrongly recovered amount and penalties against the responsible financial institution.
 
-## What does this mean for fintech companies in Nigeria?
+### What does this mean for fintech companies in Nigeria?
 
 Now, this is where things get particularly interesting.
 
@@ -306,7 +306,7 @@ Eligibility depends on the institution's regulatory status, participation in the
 
 This is an area where clearer integration pathways and regulatory guidance from the CBN could make a difference.
 
-## The other side: Consumer protection must not be ignored
+### The other side: Consumer protection must not be ignored
 
 As useful as GSI is for lenders, we should not ignore the potential implications for customers.
 
@@ -333,7 +333,7 @@ However, customers also need accessible ways to raise complaints, obtain transac
 
 The ability to recover money should come with an equally strong commitment to getting things right.
 
-## Final thoughts
+### Final thoughts
 
 I think GSI is one of the more interesting pieces of infrastructure in Nigeria's financial system.
 
