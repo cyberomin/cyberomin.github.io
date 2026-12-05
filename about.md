@@ -15,4 +15,4 @@ I'm particularly interested in opportunities where I can combine engineering lea
 
 My strongest contribution is bridging the gap between what a business wants to achieve, what its technology needs to deliver, and what its team can realistically execute.
 
-Do you want to talk? [Email me.](mailto:celestineomin@gmail.com)
+Do you want to talk? [Email me.](mailto:celestineomin@gmail.com) - celestineomin@gmail.com
