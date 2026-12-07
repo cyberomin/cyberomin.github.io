@@ -1,8 +1,12 @@
 title: Celestine Omin's Blog
 description: Sharing my thoughts on life, technology, startups and everything in between.
+tagline: Sharing my thoughts on life, technology, startups and everything in between.
 baseurl: "" # Leave empty for username.github.io; use "/repo-name" for project sites
 url: "https://cyberomin.github.io" # the base hostname & protocol for your site
 email: celestineomin@gmail.com
+twitter:
+  username: cyberomin
+  card: summary
 
 author:
   name: Celestine Omin
@@ -53,23 +57,10 @@ highlighter: rouge
 
 # social icons and sharing options
 social:
-  - icon:	twitter
-    url:	https://twitter.com/cyberomin
-    desc: Follow me on twitter
-    share_url: http://twitter.com/share
-    share_title: ?text=
-    share_link: "&amp;url="
+  name: Celestine Omin
+  links:
+    - https://twitter.com/cyberomin
+    - https://github.com/cyberomin
+    - https://ng.linkedin.com/in/celestineomin
+    - https://www.facebook.com/cyberomin
 
-  - icon:	github
-    url:	https://github.com/cyberomin
-    desc:	Find me on GitHub
-    share_url:
-    share_title:
-    share_link:
-
-  - icon:	linkedin
-    url:	https://ng.linkedin.com/in/celestineomin
-    desc:	Find me on linkedin
-    share_url:
-    share_title:
-    share_link:
