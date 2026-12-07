@@ -39,7 +39,7 @@ cta:
   button_url: "#newsletter"
 
 markdown: kramdown
-permalink: /:categories/:year/:month/:day/:title/
+permalink: /:categories/:year/:month/:day/:title.html
 highlighter: rouge
 
 # social icons and sharing options
