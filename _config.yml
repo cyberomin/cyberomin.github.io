@@ -9,6 +9,14 @@ author:
   bio: Fintech Operator & Technology Executive | Former Co-Founder, CEO & CTO, Klump | Ex-Paystack, Andela & Konga | Building & Scaling African Fintech.
   email: celestineomin@gmail.com
 
+disqus:
+  shortname: cyberomin
+  api_key: your-disqus-public-api-key
+  sso_endpoint: https://api.yourdomain.com/disqus/sso
+  login_url: https://cyberomin.github.io/login/
+  logout_url: https://cyberomin.github.io/logout/
+  site_name: Celestine Omin's Blog
+
 # GitHub Pages supported plugins
 plugins:
   - jekyll-feed
