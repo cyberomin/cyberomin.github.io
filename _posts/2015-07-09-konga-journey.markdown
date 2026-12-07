@@ -31,17 +31,17 @@ Happy birthday Konga.</p>
 
 
 <p>
-	<img src="{{ site.url }}/assets/article_images/konga-journey/konga.png"/>
+	<img src="{{ '/assets/article_images/konga-journey/konga.png' | relative_url }}"/>
 </p>
 
 This was our coming soon page
 
 <p>
-	<img src="{{ site.url }}/assets/article_images/konga-journey/1.png"/>
+	<img src="{{ '/assets/article_images/konga-journey/1.png' | relative_url }}"/>
 </p>
 
 This was what we launched with.
 
 <p>
-	<img src="{{ site.url }}/assets/article_images/konga-journey/2.png"/>
+	<img src="{{ '/assets/article_images/konga-journey/2.png' | relative_url }}"/>
 </p>

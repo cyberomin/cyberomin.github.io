@@ -13,7 +13,7 @@ The above quote sounds all too familiar, it is now cliché.
 <p>In May this year, Mary Meeker, a Morgan Stanley analyst turned venture capitalist at KPCB (Kleiner Perkins Caufield &amp; Byers), further underscored this phenomenon when she pointed out that Nigeria is the most Internet mobilized country in the world with a staggering 76% Internet mobility with India and China trialling behind her.
 <p>
 	<center>
-	<img src="{{ site.url }}/assets/article_images/2015-07-05-embrace-mobile-dont-ignore-it/kcpb.png"/>
+	<img src="{{ '/assets/article_images/2015-07-05-embrace-mobile-dont-ignore-it/kcpb.png' | relative_url }}"/>
 	<br/><small class="text-muted">Nigeria is leading.</small>
 	</center>
 </p>
@@ -22,7 +22,7 @@ The above quote sounds all too familiar, it is now cliché.
 <p>I've always held this proposition close to mind but I haven't quite grappled with its scale until recently. One of the products I very much care about is the <a href="http://community.konga.com">Konga community</a>. It is my <em>baby</em>. I popped open Google Analytics to see what was happening, I looked at every metrics and indicator available but one metric did catch my attention. Mobile. Mobile is killing it and it seems nothing can hold it back, not surprising though, but what particularly caught my attention was the fact that the mobile to desktop ratio was a staggering 63:38%. Now that's outstanding.<br/>
 <p>
 	<center>
-	<img src="{{ site.url }}/assets/article_images/2015-07-05-embrace-mobile-dont-ignore-it/mobile_web.png"/>
+	<img src="{{ '/assets/article_images/2015-07-05-embrace-mobile-dont-ignore-it/mobile_web.png' | relative_url }}"/>
 	<br/><small class="text-muted">Ratio of mobile to desktop users</small>
 	</center>
 </p>

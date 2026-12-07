@@ -1,5 +1,14 @@
-<!-- header start -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark">CO</span>
+      <span class="brand-name">{{ site.title }}</span>
+    </a>
 
-<a href="{{ site.url }}" class="logo-readium"><span class="logo" style="background-image: url({{ site.logo }})"></span></a>
-
-<!-- header end -->
+    <nav class="site-nav" aria-label="Primary Navigation">
+      {% for item in site.nav %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

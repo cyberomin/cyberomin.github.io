@@ -5,7 +5,7 @@ date:   2017-05-29 02:00:00
 categories: engineering
 description: "In the last couple of months, I have been obsessed with automation, workflows and infrastructure as code"
 ---
-<img src="{{ site.url }}/assets/article_images/terraform/terraform.png"/>
+<img src="{{ '/assets/article_images/terraform/terraform.png' | relative_url }}"/>
 
 #### Introduction
 In the last couple of months, I have been obsessed with automation, workflows and infrastructure as code. This obsession led me to explore tools like Ansible and a little bit of Chef and how to better apply them to my everyday work.
@@ -36,7 +36,7 @@ The code above is how a Terraform provider is declared. That simple. The declara
 
 To generate a token from your Digital Ocean account, simply log in to your account, click the **API** link on your menu, click on **Generate New Token** button, enter a token name and generate one. Remember to also keep this token safe and secure as bad things can happen if it gets into the wrong hands.
 
-<img src="{{ site.url }}/assets/article_images/terraform/token.png"/>
+<img src="{{ '/assets/article_images/terraform/token.png' | relative_url }}"/>
 <small>Digital Ocean generate token page</small>
 
 Now that we have our token ready, we will have to extend our initial code in *Code I* and add our Digital Ocean token like what we have below: 

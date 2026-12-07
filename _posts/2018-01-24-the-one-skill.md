@@ -6,7 +6,7 @@ categories: work
 description: "A few days ago, someone on Twitter asked me this question 'What skills do you wish you had as a beginner software developer?' When I saw the tweet notification, it got me thinking."
 ---
 
-<img src="{{ site.url }}/assets/article_images/team.jpg" style="width: auto; height: auto;"/><br/>
+<img src="{{ '/assets/article_images/team.jpg' | relative_url }}" style="width: auto; height: auto;"/><br/>
 *Picture credit: Pivotal Labs office, Sydney.*
 
 A few days ago, someone on Twitter asked me this question "What skills do you wish you had as a beginner software developer?” When I saw the tweet notification, it got me thinking. I asked myself, "Celestine, given where you’re now and what you know today, what one skill do you wish you had learned as a beginner software developer?” For the first 10 minutes, I had different things run through my mind &mdash; learn CSS better, understand the inner workings of Javascript, focus on learning how to write vanilla Javascript before jumping to a tool like jQuery (make no mistake, jQuery is one solid tool that has saved me and millions of developers around the world unnecessary headache), get a better grip of CS fundamentals. 

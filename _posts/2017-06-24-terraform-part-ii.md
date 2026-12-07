@@ -5,7 +5,7 @@ date:   2017-06-24 04:00:00
 categories: engineering
 description: "In Part I, I introduced us to the concept of IAC(Infrastructure as Code) using Terraform, and we explored the awesomeness of Terraform"
 ---
-<img src="{{ site.url }}/assets/article_images/terraform/terraform.png"/>
+<img src="{{ '/assets/article_images/terraform/terraform.png' | relative_url }}"/>
 
 In [Part I](http://cyberomin.github.io/engineering/2017/05/29/terraform-introduction.html), I introduced you to the concept of IAC(Infrastructure as Code) using [Terraform](https://www.terraform.io/), and we explored the awesomeness of Terraform. While the code we used in Part I for provisioning a simple server worked very well, the system we eventually provisioned was hardly a scalable system and not one I would recommend for production use. The reasoning is simple, running a single server for your entire application is almost as bad as lighting a match in a gas station, bad things can and will  happen. To save the burns let’s look at high availability setup. 
 
@@ -89,7 +89,7 @@ In the last section of our load balancer resource block, we attach our droplets 
 
 The setup above is all that is needed, to put together a simple layer 4 load balancer. The only missing bit here is a database server. 
 
-<img src="{{ site.url }}/assets/article_images/terraform/load_balancing.png"/>
+<img src="{{ '/assets/article_images/terraform/load_balancing.png' | relative_url }}"/>
 <small>Image credit: Digital Ocean</small>
 
 Adding a database is simple, at the time of this writing, Digital Ocean, unlike AWS, does not offer a managed database service like RDS. We will need to roll out our own manually. To provision a server to install the databse onto, we will create another droplet resource, just like we did for the web. Putting everything together, we have:

@@ -5,7 +5,7 @@ date:   2026-11-25
 categories: startup
 description: "Except you have been off of social media in the last three weeks, you have probably come across the news that rocked the headlines in the last couple of days; Jensen Huang's &mdash; the founder and CEO of Nvidia &mdash; resignation and subsequent reinstatement at Nvidia"
 ---
-<img src="{{ site.url }}/assets/article_images/2026/nvidia.png"/>
+<img src="{{ '/assets/article_images/2026/nvidia.png' | relative_url }}"/>
 
 Except you've been off social media in the last three weeks, you've probably come across the news that rocked the headlines in the last couple of days: Jensen Huang, the founder and CEO of NVIDIA, resigned and was subsequently reinstated by the company.
 

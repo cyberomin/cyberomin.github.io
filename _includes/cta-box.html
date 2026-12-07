@@ -1,0 +1,11 @@
+<section id="newsletter" class="cta-box" aria-label="Newsletter Signup">
+  <div class="cta-content">
+    <p class="cta-eyebrow">Free Newsletter</p>
+    <h2>{{ site.cta.heading }}</h2>
+    <p>{{ site.cta.text }}</p>
+  </div>
+  <form class="cta-form" action="#" method="post" onsubmit="event.preventDefault(); alert('Connect your email service (ConvertKit, Buttondown, Mailchimp, etc.) action URL here.');">
+    <input type="email" name="email" placeholder="Enter your email address" required aria-label="Email address" />
+    <button type="submit" class="btn btn-primary">{{ site.cta.button_text }}</button>
+  </form>
+</section>

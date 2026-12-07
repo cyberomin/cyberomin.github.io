@@ -21,11 +21,11 @@ Progressive Web Apps, though fairly new, has caught up quite quickly and it's fa
 #### Why?
 From internal data and assessment, it was discovered that the mobile optimised version of Konga was approximately 2MB, despite best efforts to optimised and serve mobile-first content. This doesn't only degrade the entire experience, it cost the user&mdash;data cost&mdash;a lot more when browsing our website from a mobile device.
 
-<img src="{{ site.url }}/assets/article_images/konga-pwa/data.png" style="border-top:solid 1px #CCC;"/>
+<img src="{{ '/assets/article_images/konga-pwa/data.png' | relative_url }}" style="border-top:solid 1px #CCC;"/>
 
 It's no news to any industry observer that Africa is a mobile-first continent&mdash;[Mary Meeker, a partner at KPCB, famously declared Nigeria as the most mobilised country in the world](http://cyberomin.github.io/mobile/2015/07/05/embrace-mobile-dont-ignore-it.html)&mdash;as such, investing in one's mobile strategy shouldn’t be an afterthought. This reality isn't different from what we have seen at Konga. A large portion of our user base consume our services from mobile devices and we owe it to them to provide them with the best possible mobile experience.
 
-<img src="{{ site.url }}/assets/article_images/konga-pwa/traffic.png" style="border-left:solid 1px #CCC;"/>
+<img src="{{ '/assets/article_images/konga-pwa/traffic.png' | relative_url }}" style="border-left:solid 1px #CCC;"/>
 
 While our existing mobile website isn't inherently bad, PWA allows us to take advantage of some native mobile capabilities and it provides us with a platform to build an offline-first system. This makes really good sense if you take our erratic mobile network service into consideration.
 
@@ -49,21 +49,21 @@ Right out of the gate, Progressive Web Apps allows you to take advantage of tech
 
 <ul class="list-inline">
 	<li>
-		<img src="{{ site.url }}/assets/article_images/konga-pwa/offline.jpeg" style="width: 250px; height:auto;"/>
+		<img src="{{ '/assets/article_images/konga-pwa/offline.jpeg' | relative_url }}" style="width: 250px; height:auto;"/>
 	</li>
 
 	<li>
-		<img src="{{ site.url }}/assets/article_images/konga-pwa/home.jpeg" style="width: 250px; height:auto;"/>
+		<img src="{{ '/assets/article_images/konga-pwa/home.jpeg' | relative_url }}" style="width: 250px; height:auto;"/>
 	</li>
 </ul>
 
 <ul class="list-inline">
 	<li>
-		<img src="{{ site.url }}/assets/article_images/konga-pwa/category.jpeg" style="width: 250px; height:auto;"/>
+		<img src="{{ '/assets/article_images/konga-pwa/category.jpeg' | relative_url }}" style="width: 250px; height:auto;"/>
 	</li>
 
 	<li>
-		<img src="{{ site.url }}/assets/article_images/konga-pwa/details.jpeg" style="width: 250px; height:auto;"/>
+		<img src="{{ '/assets/article_images/konga-pwa/details.jpeg' | relative_url }}" style="width: 250px; height:auto;"/>
 	</li>
 </ul>
 <em>Screens from KongaEZ</em>

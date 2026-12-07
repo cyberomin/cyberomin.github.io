@@ -6,7 +6,7 @@ categories: work
 description: "For as long as I can remember, payments, in general, has been a bit of an issue in Nigeria and Africa at large."
 ---
 
-<img src="{{ site.url }}/assets/article_images/paystack/logo.png"/>
+<img src="{{ '/assets/article_images/paystack/logo.png' | relative_url }}"/>
 
 For as long as I can remember, payments, in general, has been a bit of an issue in Nigeria and Africa at large. While a lot of progress has been made, a lot still needs to happen and we are far from where we should be. There’s hardly a day that goes by without seeing someone asking how they can move money from one African country to the other. Sadly, the existing channel today are either outdated or usually stressful. This is without taking into consideration the ridiculous fees that usually accompany these sort of transactions. 
 
@@ -22,7 +22,7 @@ A couple of months ago, Shola and I started yet another conversation, and this t
 
 Recently, I accepted an offer to become the first Engineering Manager at Paystack. I have spent some time now with the team and I can tell you for a fact that they are _good peoples_. 
 
-<img src="{{ site.url }}/assets/article_images/paystack/me.jpg"/>
+<img src="{{ '/assets/article_images/paystack/me.jpg' | relative_url }}"/>
 <small>Photo credit: Mohini Ufeli</small>
 
 **What will I be doing?**

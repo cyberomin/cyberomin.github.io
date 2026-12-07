@@ -5,7 +5,7 @@ date:   2026-11-08
 categories: startups
 description: "In an earlier post, I had wrote about my previous company; Klump. I talked about the painful challenges of building a credit based [business in a market like Nigeria]"
 ---
-<img src="{{ site.url }}/assets/article_images/2026/nigeria-credit-scoring-ecosystem.jpg"/>
+<img src="{{ '/assets/article_images/2026/nigeria-credit-scoring-ecosystem.jpg' | relative_url }}"/>
 
 > NIBSS, but for the credit ecosystem.
 
@@ -16,7 +16,7 @@ In this post, I will discuss the challenges associated with eligibility checks a
 
 Credit companies in Nigeria face a number of challenges, chief among them being loan collection and access to accurate data for eligibility checks. For a lender, eligibility checks aren't a one-time exercise. They are recurrent. The very fact that a borrower was eligible a couple of months ago doesn't necessarily mean they will be eligible this today.
 
-##### Let's talk about collection:
+#### Let's talk about collection:
 For loan collection, a typical user is asked to leave a card on file. However, a card, in itself, isn't foolproof.
 
 Here's a typical sequence. A user adds a card at checkout. The card is tokenized by a payment processor, the credit company stores the credit company stores the card token and uses it to charge the borrower on the relevant due dates throughout the loan tenor.
@@ -28,7 +28,7 @@ While this should work in theory, the process comes with a number of problems:
 
 The issues above can be solved by Direct Debit. 
 
-##### So what exactly is a Direct Debit?
+#### So what exactly is a Direct Debit?
 A **Direct Debit** is an automated payment arrangement where a customer authorizes a business or organization to withdraw recurring fixed or variable amounts directly from their bank account. 
 
 The user gives the organization an authorization mandate during the loan booking process, which solves the collection problem.
@@ -46,7 +46,7 @@ Now, the elephant in the room is the credit check at the point of underwriting. 
 3. Does this user have an active loan?
 	- If the user has an active loan, is the user making the required repayments? 
 
-##### This is how I imagine we will fix this.
+#### This is how I imagine we will fix this.
 A central repository where all fintech companies and Deposit Money Banks (DMBs) submit their loan data. This will happen in real time, with no batch processing.
 
 A user approaches an institution for a loan. The institution collects the user's identifier, in this case, their BVN, and runs an eligibility check. If the check is successful, the loan is disbursed, its details are stored in the central repository, and the information is made available to other lenders instantaneously. 
@@ -55,7 +55,7 @@ As the user pays off their loan obligation, either manually or through an automa
 
 What's the incentive here? A unified repository for all interested parties, with the major value proposition being lower NPLs (non-performing loans) for all parties with a vested interest. 
 
-##### Borrowing history check
+#### Borrowing history check
 To check the loan status of a user with the BVN `12345678`, send a `GET` request as follows
 Loan status:
 ```bash
@@ -152,7 +152,7 @@ The loan `state`  can be either `paid`, indicating that the loan has been fully 
 
 With the response above, a lender, whether new or existing, can easily determine that the user has an existing loan with a commercial bank, along with its repayment history.
 
-##### Booking a loan
+#### Booking a loan
 When booking a loan, the lender sends a `POST` request as follows: 
 ```bash
 curl -X POST /v1/loan-status \
@@ -163,7 +163,7 @@ curl -X POST /v1/loan-status \
 
 The borrower's `bvn`, the loan's `principal`, rate `rate`, repayment start date `repayment_start_date`, loan `currency` and the loan `tenor`. The `repayment_start_date` is important because most institutions might offer a moratorium to their customers based on a special arrangement.
 
-##### Mechanics: how this will work
+#### Mechanics: how this will work
 It goes without saying that the system described above will only be available to licensed institutions. Before a lender can access a user's lending history, it will need a virtual token to spend. Tokens are earned every time a lender posts new loan information or updates an existing loan record. 
 
 Every new loan booked earns the lender 10 tokens. Every subsequent loan update earns the lender another 5 tokens. So, a loan with a three months tenor will earn the lender a total of 25 tokens. The lender spends 15 tokens each time it attempts to access a user's lending profile. 
@@ -172,7 +172,7 @@ If a lender runs out of tokens, it can purchase additional tokens with real mone
 
 While the above system is a good starting point, I think we can take this a step further.
 
-##### Calculating a borrower's credit score
+#### Calculating a borrower's credit score
 Now, having a central repository where all lenders can see a borrower's lending history is great, but I think we can take this a step further.
 
 What if, instead of every lender having to interpret a borrower's lending history independently, the system could calculate a credit score for that borrower?
@@ -185,7 +185,7 @@ For a start, I would use a scoring system that ranges from 300 to 850, where 850
 
 I'd break the calculation into five components:
 
-###### 1. Repayment behaviour (40%)
+#### 1. Repayment behaviour (40%)
 This is arguably the most important signal.
 
 Does the borrower consistently repay their loans when due? Have they missed instalments? When they miss a payment, how long does it take them to make good on that obligation?
@@ -194,7 +194,7 @@ I would calculate this using the proportion of scheduled repayments made on or b
 
 A borrower who has consistently paid their loans over the last six months should have a better repayment score than someone whose recent repayment history is characterised by missed payments, even if they had a good repayment record three years ago.
 
-###### 2. Delinquency and default history (25%)
+#### 2. Delinquency and default history (25%)
 Missing a repayment isn't necessarily the same as defaulting on a loan.
 
 A borrower who misses a repayment by five days shouldn't be treated the same way as someone who has failed to service a loan for six months.
@@ -239,7 +239,7 @@ For example:
 
 The system should also consider whether the borrower eventually made good on the obligation. A historical delinquency that has been fully resolved shouldn't carry the same weight as an outstanding default.
 
-###### 3. Existing debt exposure (15%)
+#### 3. Existing debt exposure (15%)
 Someone can have an excellent repayment history and still be over-leveraged.
 
 For example, imagine someone earning N500,000 monthly who already has loan repayments of N200,000 across two institutions.
@@ -256,7 +256,7 @@ I'd use a debt service ratio (DSR) to measure this:
 
 The higher the ratio, the more pressure the borrower is likely to experience when servicing additional debt.
 
-###### 4. Credit history and consistency (10%)
+#### 4. Credit history and consistency (10%)
 How long has this individual been participating in the credit ecosystem?
 
 Someone who has maintained a consistent repayment record for five years provides more evidence of their credit behaviour than someone who has only taken their first loan three months ago.
@@ -267,7 +267,7 @@ One important distinction here: someone who has never taken a loan shouldn't aut
 
 The system should distinguish between a borrower with no credit history and someone with a history of poor repayment.
 
-###### 5. Recent credit activity (10%)
+#### 5. Recent credit activity (10%)
 How frequently is this borrower taking on new financial obligations?
 
 For example, someone who has taken four loans from different institutions within the last 30 days might require additional scrutiny.
@@ -276,7 +276,7 @@ The system should look at the number of recently originated loans, the growth in
 
 This is particularly important because the central repository makes it possible to identify borrowing activities that an individual lender might otherwise not see.
 
-###### Putting the numbers together
+#### Putting the numbers together
 Each of these five components produces a score between 0 and 100.
 
 I'd then combine them using the following formula:
@@ -379,7 +379,7 @@ We can then classify borrowers into different risk categories:
 
 These are proposed starting bands, not established regulatory thresholds. They would need to be validated against actual loan performance.
 
-###### What happens when someone has never taken a loan?
+#### What happens when someone has never taken a loan?
 This is an interesting one.
 
 I don't think someone who has never borrowed should automatically receive a poor credit score. That would defeat the purpose of creating an inclusive credit ecosystem.
@@ -397,7 +397,7 @@ I'd therefore return two things whenever a lender queries a borrower:
 1. The borrower's credit score.
 2. The confidence level of that score.
 
-###### The bigger picture
+#### The bigger picture
 I think this is where the real opportunity lies.
 
 The repository shouldn't just tell a lender whether someone has an outstanding loan. It should provide a continuously updated picture of that individual's credit behaviour across the financial ecosystem.
@@ -412,5 +412,5 @@ The interesting thing is that the more institutions participate, the more useful
 
 > We shouldn't just be building a place where lenders share loan information. We should be building an infrastructure that helps the entire financial ecosystem make better credit decisions.
 
-###### Policy
+#### Policy
 For this to work, the government will have to be the primary driver, with buy-in from every institution that intends to offer credit.

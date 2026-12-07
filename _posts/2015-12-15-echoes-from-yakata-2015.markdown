@@ -6,7 +6,7 @@ categories: startup
 description: "Yakata 2015 has come and gone, but the events leading to this momentous day will forever be etched in our memories. The engineering team at Konga, without mincing words, made giant leaps. We stepped out of our comfort zones and challenged the status quo. We built new services(we’re moving towards micro services) and improved on our monitoring."
 ---
 
-<img src="{{ site.url }}/assets/article_images/yakata-2015/yakata.jpg"/>
+<img src="{{ '/assets/article_images/yakata-2015/yakata.jpg' | relative_url }}"/>
 
 Yakata 2015 has come and gone, but the events leading to this momentous day will forever be etched in our memories.
 The engineering team at Konga, without mincing words, made giant leaps. We stepped out of our comfort zones and challenged the status quo. We built new services(we’re moving towards microservices) and improved on other critical parts of our systems, example monitoring.
@@ -45,16 +45,16 @@ During all of these, KongaPay, Konga’s in-house payment system processed more 
 With this much success, comes so much pressure and the major pressure was that of fulfilling customers orders in record time. Below are some of what took place
 
 
-<img src="{{ site.url }}/assets/article_images/yakata-2015/1.png"/><br/>
+<img src="{{ '/assets/article_images/yakata-2015/1.png' | relative_url }}"/><br/>
 <small class="text-muted">A customer comes to pick her order at the Gwagwalada distribution center.</small>
 
-<img src="{{ site.url }}/assets/article_images/yakata-2015/2.png"/><br/>
+<img src="{{ '/assets/article_images/yakata-2015/2.png' | relative_url }}"/><br/>
 <small class="text-muted">K-Express Ondo distribution center with orders ready to be dispatched to customers.</small>
 
-<img src="{{ site.url }}/assets/article_images/yakata-2015/3.png"/><br/>
+<img src="{{ '/assets/article_images/yakata-2015/3.png' | relative_url }}"/><br/>
 <small class="text-muted">K-Express Ikorodu Items being prepared for Delivery</small>
 
-<img src="{{ site.url }}/assets/article_images/yakata-2015/4.png"/><br/>
+<img src="{{ '/assets/article_images/yakata-2015/4.png' | relative_url }}"/><br/>
 <small class="text-muted">K-Express Calabar filled with Orders</small>
 
 
