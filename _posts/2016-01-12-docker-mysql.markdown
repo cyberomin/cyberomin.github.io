@@ -24,5 +24,5 @@ From my list, you could see that the first container is a MySQL image and this i
 Then run `docker-machine ip default`, it should tell you the IP of the Docker machine. This is the MySQL host you will be connecting to.
 Mine is `192.168.99.100`. That’s it. That simple.
 
-<img src="{{ site.url }}/assets/article_images/docker/docker.png"/>
+<img src="{{ '/assets/article_images/docker/docker.png' | relative_url }}"/>
 <em style="color:#666; font-size:13px">SequelPro</em>

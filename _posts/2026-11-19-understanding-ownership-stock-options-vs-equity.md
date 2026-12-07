@@ -55,7 +55,7 @@ For example, if Etim leaves at the end of his third year, 75% of his options (1,
 
 If he can't come up with the money within that period, he could lose the opportunity to exercise those options.
 
-<img src="{{ site.url }}/assets/article_images/2026/stock-options.png"/>
+<img src="{{ '/assets/article_images/2026/stock-options.png' | relative_url }}"/>
 
 So, what does this mean for Etim?
 

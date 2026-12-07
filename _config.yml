@@ -1,28 +1,46 @@
-# Build settings
-markdown: kramdown
-highlighter: rouge
-
-# Site settings
-title: "Celestine Omin"
-description: > # this means to ignore newlines until "email:"
-   On Software, life and everything in-between
-
+title: Celestine Omin's Blog
+description: Sharing my thoughts on life, technlogy, startups and everything in between.
+baseurl: "" # Leave empty for username.github.io; use "/repo-name" for project sites
+url: "https://cyberomin.github.io" # the base hostname & protocol for your site
 email: celestineomin@gmail.com
-#blog logo
-logo: "/assets/images/author.jpg"
-# blog cover
-cover: "/assets/images/bg.png"
 
-name: 'Celestine Omin'
-author: 'Celestine Omin'
-author_image: "/assets/images/author.jpg"
+author:
+  name: Celestine Omin
+  bio: Fintech Operator & Technology Executive | Former Co-Founder, CEO & CTO, Klump | Ex-Paystack, Andela & Konga | Building & Scaling African Fintech.
+  email: celestineomin@gmail.com
 
-# permalink: /:categories/:title/
+# GitHub Pages supported plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Navigation links
+nav:
+  - title: Home
+    url: /
+  - title: Startup
+    url: /?category=startup
+  - title: Life
+    url: /?category=Life
+  - title: About
+    url: /about/
+  - title: LinkedIn
+    url:	https://ng.linkedin.com/in/celestineomin
+  - title: X
+    url:	https://twitter.com/cyberomin
 
 paginate:	5
 
-url: "https://cyberomin.github.io" # the base hostname & protocol for your site
-baseurl: ""
+# Newsletter / CTA settings
+cta:
+  heading: Get Weekly Copywriting & Content Notes
+  text: One practical essay every Tuesday—zero fluff, easy to apply.
+  button_text: Subscribe Free
+  button_url: "#newsletter"
+
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+highlighter: rouge
 
 # social icons and sharing options
 social:
@@ -32,13 +50,6 @@ social:
     share_url: http://twitter.com/share
     share_title: ?text=
     share_link: "&amp;url="
-
-#  - icon:	facebook
-#    url:	https://facebook.com/???
-#    desc: Connect with me facebook
-#    share_url: https://www.facebook.com/sharer.php
-#    share_title: ?t=
-#    share_link: "&amp;u="
 
   - icon:	github
     url:	https://github.com/cyberomin

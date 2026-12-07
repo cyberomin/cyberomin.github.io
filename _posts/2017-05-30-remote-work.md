@@ -27,14 +27,14 @@ We are big believers in the agile methodology, as such, we take things like cont
 
 CirleCI further allows us to enforce some defined standards like a coding style, it lint's all of our code and this process helps keeps our code base clean and promote consistency. 
 
-<img src="{{ site.url }}/assets/article_images/slack/circleci-slack.png"/>
+<img src="{{ '/assets/article_images/slack/circleci-slack.png' | relative_url }}"/>
 _CircleCI/Slack integration. Photo credit - Igor Davydenko_
 
 **JIRA and GitHub:** are other tools that we use extensively. We use feature branching in our workflow, which means every JIRA ticket is a branch. The integration between JIRA and GitHub allows us to go straight from a JIRA ticket to a GitHub branch, and since we have a *PULL_REQUEST_TEMPLATE* that requires us to include the JIRA ticket ID, we can easily go back to JIRA from GitHub. 
 
 When a branch is pushed into GitHub, JIRA links it automatically to its assigned ticket. 
 
-<img src="{{ site.url }}/assets/article_images/slack/jira.png"/>
+<img src="{{ '/assets/article_images/slack/jira.png' | relative_url }}"/>
 
 _A JIRA ticket, showing the associated GitHub branch, number of commits and pull request status_
 

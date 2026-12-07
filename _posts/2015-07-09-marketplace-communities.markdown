@@ -21,7 +21,7 @@ December last year, I took up the responsibility to build an online <a href="htt
 
 Online community forums for marketplaces aren't new &mdash; <a href="https://www.etsy.com/forums" target="_blank">Etsy</a>, <a href="https://ecommerce.shopify.com/forums" target="_blank">Shopify</a>, <a href="https://sellercentral.amazon.com/forums/index.jspa" target="_blank">Amazon</a> and <a href="http://community.ebay.com/" target="_blank">Ebay</a> &mdash; all run their own forum. You may wonder, but why is this a big deal? I'll explain. In today's world, managing communication, passing information and gathering feedback from a large number of people in a well structured and controlled manner is fast becoming a huge challenge. While sending and receiving emails are great, responding to individual complaints based on those emails quickly becomes unwieldy. You will need an entire team to handle this task. This is where a forum shines. It fills this void. A forum offers you a tool that allows you tap into the minds of your consumers.
 
-<img src="{{ site.url }}/assets/article_images/communities/announcement.png"/>
+<img src="{{ '/assets/article_images/communities/announcement.png' | relative_url }}"/>
 <span class="text-muted"><em><a href="http://community.konga.com/thread/introducing-the-new-order-life-cycle-on-konga-mall">An announcement. Forum users can't comment. They only read.</a></em></span>
 
 <strong>Advantages of a community forum</strong><br/>
@@ -37,17 +37,17 @@ Konga's users, both merchants and customers had issues and legitimate ones at th
 
 When we launched self-fulfil (a service that allows merchants deliver items by themselves, essentially bypassing third party logistics companies), one of the biggest request we got from merchants was a way to offer free delivery on an item(SKU) level. Our initial plan and concept were to offer this feature on a store level, our assumption was wrong. Merchants quickly realized that this wasn't going to work for them. They wanted a way to indicate what item was eligible for free shipping. They pushed hard for this feature. We listened to them and gave them what they wanted, what happened next was really remarkable, merchants daily orders shot up by approximately 300%.
 
-<img src="{{ site.url }}/assets/article_images/communities/free-delivery.png"/>
+<img src="{{ '/assets/article_images/communities/free-delivery.png' | relative_url }}"/>
 <span class="text-muted"><em>Free delivery tags on products</em></span>
 
 The number of inbound complaints we have had to deal with has gone down significantly as merchants and buyers willingly, out of  their own volition, proffer solutions to challenges faced by other merchants and customers.
 
-<img src="{{ site.url }}/assets/article_images/communities/how-do-i-ship.png"/>
+<img src="{{ '/assets/article_images/communities/how-do-i-ship.png' | relative_url }}"/>
 <span class="text-muted"><em>Inbound questions from merchants</em></span>
 
 Request for complimentary services like content uploading, copy writing and photography services grew significantly.
 
-<img src="{{ site.url }}/assets/article_images/communities/photo.png"/>
+<img src="{{ '/assets/article_images/communities/photo.png' | relative_url }}"/>
 <span class="text-muted"><em><a href="http://community.konga.com/thread/i-need-a-konga-certified-photographer-in-my-area">A photography request</a></em></span>
 
 <strong>The Road Ahead</strong><br/>

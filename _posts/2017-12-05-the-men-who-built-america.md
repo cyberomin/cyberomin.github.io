@@ -7,7 +7,7 @@ description: "Cornelius Vanderbilt started his rail empire by borrowing $100 to 
 small ferry boat. He quickly earned the reputation of a shrewd business man. He
 always got ahead by any means necessary."
 ---
-<img src="{{ site.url }}/assets/article_images/tmwba/vanderbilt.jpg" style="width: 250px; height: auto"/>
+<img src="{{ '/assets/article_images/tmwba/vanderbilt.jpg' | relative_url }}" style="width: 250px; height: auto"/>
 
 > Disclaimer - this is a direct compilation of a twitter thread I made. No edits whatsoerver made here. 
 
@@ -31,7 +31,7 @@ Vanderbilt wasn’t contented with being the rail king; he wanted the world to k
 
 ---
 
-<img src="{{ site.url }}/assets/article_images/tmwba/john.png" style="width: 250px; height: auto"/>
+<img src="{{ '/assets/article_images/tmwba/john.png' | relative_url }}" style="width: 250px; height: auto"/>
 
 **John D. Rockefeller**
 
@@ -49,7 +49,7 @@ Scott, seeing the pipeline as the future, invested in his own pipelines. Scott, 
 
 ---
 
-<img src="{{ site.url }}/assets/article_images/tmwba/carnegie.jpg" style="width: 250px; height: auto"/>
+<img src="{{ '/assets/article_images/tmwba/carnegie.jpg' | relative_url }}" style="width: 250px; height: auto"/>
 
 **Andrew Carnegie**
 
@@ -73,7 +73,7 @@ Andrew had a big problem in his hand, as Frick became increasingly more powerful
 
 ---
 
-<img src="{{ site.url }}/assets/article_images/tmwba/morgan.jpg" style="width: 250px; height: auto"/>
+<img src="{{ '/assets/article_images/tmwba/morgan.jpg' | relative_url }}" style="width: 250px; height: auto"/>
 
 **JP Morgan**
 
@@ -124,7 +124,7 @@ Roosevelt wins and Morgan's railroad monopoly is broken up, this was a sign of t
 
 ---
 
-<img src="{{ site.url }}/assets/article_images/tmwba/henry.jpg" style="width: 250px; height: auto"/>
+<img src="{{ '/assets/article_images/tmwba/henry.jpg' | relative_url }}" style="width: 250px; height: auto"/>
 
 **Henry Ford**
 

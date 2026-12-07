@@ -36,7 +36,7 @@ A website of this nature is guaranteed to have hundreds of thousands of visitors
 Static contents &mdash; Javascript, CSS and images &mdash; could have been better managed. Combining the stylesheets and javascript into a single file respectively would further help the response time as this will reduce the number of round trips. The different tiny images on the website could have been made into a sprite, there is no point in loading logos of the stakeholders individually. This will further reduce the round trip and create a better experience. Aside from minifying the static contents, serving them through a CDN(content delivery network) is something that should really be considered. It takes a total of 46 round trips and a content size of 5MB to get the entire website to display.
 
 <p>
-	<img src="{{ site.url }}/assets/article_images/n-power/npower.png"/>
+	<img src="{{ '/assets/article_images/n-power/npower.png' | relative_url }}"/>
 	<small>Network request of the N-Power website</small>
 </p>
 
