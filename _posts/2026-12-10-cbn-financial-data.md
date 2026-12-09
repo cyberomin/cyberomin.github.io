@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Nigeria Wants Your Financial Data to Stay in Nigeria. What Does This Really Mean?"
-date:   2026-12-08
+date:   2026-12-10
 categories: startup
 tags: [featured]
 description: "Imagine you borrowed ₦500,000 from GTBank. You have a repayment agreement with the bank, but for one reason or another, you stopped making payments. Meanwhile, you have another account with UBA. You receive your salary there, keep your savings there and generally go about your business."
