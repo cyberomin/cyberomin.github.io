@@ -4,7 +4,7 @@ title:  "Nigeria Wants Your Financial Data to Stay in Nigeria. What Does This Re
 date:   2026-12-10
 categories: startup
 tags: [featured]
-description: "Imagine you borrowed ₦500,000 from GTBank. You have a repayment agreement with the bank, but for one reason or another, you stopped making payments. Meanwhile, you have another account with UBA. You receive your salary there, keep your savings there and generally go about your business."
+description: "On June 15, 2026, the Central Bank of Nigeria (CBN) issued a circular introducing new requirements for how financial institutions in Nigeria store and manage payment transaction data. The directive is quite straightforward: payment transaction data generated in Nigeria MUST be stored and managed in Nigeria. Financial institutions have until January 1, 2027, to comply fully"
 ---
 On June 15, 2026, the Central Bank of Nigeria (CBN) issued a circular introducing new requirements for how financial institutions in Nigeria store and manage payment transaction data.
 
