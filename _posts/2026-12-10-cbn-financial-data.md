@@ -6,6 +6,8 @@ categories: regulation
 tags: [featured]
 description: "On June 15, 2026, the Central Bank of Nigeria (CBN) issued a circular introducing new requirements for how financial institutions in Nigeria store and manage payment transaction data. The directive is quite straightforward: payment transaction data generated in Nigeria MUST be stored and managed in Nigeria. Financial institutions have until January 1, 2027, to comply fully"
 ---
+<img src="{{ '/assets/article_images/2026/nigerian-financial-data-security.png' | relative_url }}" alt="Data Security and Localization"/>
+
 On June 15, 2026, the Central Bank of Nigeria (CBN) issued a circular introducing new requirements for how financial institutions in Nigeria store and manage payment transaction data.
 
 The directive is quite straightforward: payment transaction data generated in Nigeria **MUST** be stored and managed in Nigeria. Financial institutions have until **January 1, 2027**, to comply fully.
