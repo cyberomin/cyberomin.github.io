@@ -25,6 +25,7 @@ disqus:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-target-blank
   #- jekyll-redirect-from
 
 # Navigation links
