@@ -2,7 +2,7 @@
 layout: post
 title:  "Nigeria Wants Your Financial Data to Stay in Nigeria. What Does This Really Mean?"
 date:   2026-12-10
-categories: regulatory
+categories: regulation
 tags: [featured]
 description: "On June 15, 2026, the Central Bank of Nigeria (CBN) issued a circular introducing new requirements for how financial institutions in Nigeria store and manage payment transaction data. The directive is quite straightforward: payment transaction data generated in Nigeria MUST be stored and managed in Nigeria. Financial institutions have until January 1, 2027, to comply fully"
 ---
