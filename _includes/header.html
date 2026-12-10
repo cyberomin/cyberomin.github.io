@@ -5,7 +5,10 @@
       <span class="brand-name">{{ site.title }}</span>
     </a>
 
-    <nav class="site-nav" aria-label="Primary Navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menu
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary Navigation">
       {% for item in site.nav %}
         <a href="{{ item.url | relative_url }}"
           {% if item.url contains 'https' %}target="_blank" rel="noopener noreferrer"{% endif %}>
@@ -14,4 +17,16 @@
       {% endfor %}
     </nav>
   </div>
+  <script>
+      // Menu toggle
+    const toggleButton = document.querySelector('.nav-toggle');
+    const navMenu = document.querySelector('.site-nav');
+
+    if (toggleButton && navMenu) {
+      toggleButton.addEventListener('click', () => {
+        const isOpen = navMenu.classList.toggle('is-open');
+        toggleButton.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+</script>
 </header>
