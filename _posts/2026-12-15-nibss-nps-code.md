@@ -158,16 +158,6 @@ People will still need to be careful about fake payment requests, impersonation,
 
 One clear benefit here is that this new system will reduce reverse lookups for account details.
 
-### 4. It could improve the payment experience
-
-The long-term goal is to make payments easier.
-
-A customer should be able to pay a merchant without having to request account details, copy numbers, confirm account names and go through unnecessary steps.
-
-If implemented properly, the NPS Code could make digital payments feel more like using a simple payment address.
-
-This could be particularly useful as more Nigerians embrace digital commerce.
-
 ## What does this mean for Nigerian fintech companies?
 
 This is arguably one of the most interesting aspects of the announcement.
