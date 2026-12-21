@@ -14,6 +14,8 @@ That curiosity led me to a research paper titled *Anatomy of Biometric Passports
 
 This article is my attempt to break down the paper and explain how the technology behind biometric passports works, using simple language that anyone can understand.
 
+___
+
 **Have you ever wondered what happens when you place your passport on a scanner at an airport? There is a lot more happening than simply reading your name and looking at your photograph.**
 
 The passport you carry around today may contain technology that allows a machine to verify your identity electronically.
