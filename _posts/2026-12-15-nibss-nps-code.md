@@ -3,7 +3,6 @@ layout: post
 title:  "NIBSS NPS Code: The Future of Sending and Receiving Money in Nigeria Without Sharing Your Account Number"
 date:   2026-12-15
 categories: regulation
-tags: [featured]
 description: "Today, after making your purchase, the shop attendant asks you to transfer the money. You open your banking app, initiate the transfer and ask for the shop's account number. The attendant gives you the number, you copy it, confirm the account name and send the money."
 ---
 Today, after making your purchase, the shop attendant asks you to transfer the money. You open your banking app, initiate the transfer and ask for the shop's account number. The attendant gives you the number, you copy it, confirm the account name and send the money.
