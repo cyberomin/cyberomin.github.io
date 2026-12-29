@@ -3,7 +3,6 @@ layout: post
 title:  "Your Passport Is More Than a Booklet: Understanding the Technology Behind Biometric Passports"
 date:   2026-12-21
 categories: regulation
-tags: [featured]
 description: "The passport you carry around today may contain technology that allows a machine to verify your identity electronically. This technology is called *biometrics*, and it is changing how governments identify people, secure travel documents and prevent identity fraud. But how does it work? What information is stored inside your passport? Can someone simply scan your passport and steal your information?"
 ---
 Recently, I tried to verify my identity on LinkedIn. I made several attempts but couldn't get it to work. For some strange reason, the biometric verification process using my passport kept failing.
